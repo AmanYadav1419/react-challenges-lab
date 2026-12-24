@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Aman-Yadav1419/Reactjs-30-PlusProblems"><img src="https://img.shields.io/badge/Problems-37%2B%20Challenges-blue?style=for-the-badge&logo=react" alt="Problems Count" /></a>
+  <a href="https://github.com/AmanYadav1419/react-challenges-lab"><img src="https://img.shields.io/badge/Problems-37%2B%20Challenges-blue?style=for-the-badge&logo=react" alt="Problems Count" /></a>
   <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-18.2.0-61dafb?style=for-the-badge&logo=react&logoColor=black" alt="React 18" /></a>
   <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-5.2.0-646cff?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
   <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-3.4.3-38bdf8?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
@@ -68,8 +68,8 @@ Follow these simple steps to run the lab locally:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Aman-Yadav1419/Reactjs-30-PlusProblems.git
-cd Reactjs-30-PlusProblems
+git clone https://github.com/AmanYadav1419/react-challenges-lab.git
+cd react-challenges-lab
 ```
 
 ### 2. Install dependencies
